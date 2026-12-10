@@ -1,0 +1,8 @@
+[
+  { "code": "FPK", "name": "Finsbury Park", "miles": 0 },
+  { "code": "SGR", "name": "Stroud Green", "miles": 3.5 },
+  { "code": "CRE", "name": "Crouch End", "miles": 7.25 },
+  { "code": "HGT", "name": "Highgate", "miles": 11 },
+  { "code": "MSH", "name": "Muswell Hill", "miles": 15.5 },
+  { "code": "APL", "name": "Alexandra Palace", "miles": 19 }
+]

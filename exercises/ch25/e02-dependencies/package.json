@@ -1,0 +1,15 @@
+{
+  "name": "@northern-heights/departures",
+  "version": "1.0.0",
+  "description": "How the Northern Heights Line describes a departure.",
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "vp pack"
+  },
+  "devDependencies": {
+    "date-fns": "^4.4.0"
+  }
+}

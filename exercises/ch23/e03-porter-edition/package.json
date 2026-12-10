@@ -1,0 +1,8 @@
+{
+  "name": "northern-heights-timetable-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vp dev"
+  }
+}

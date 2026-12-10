@@ -1,0 +1,11 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`prints the summer poster for Highgate 1`] = `
+"Summer departures from Highgate
+
+10:15  Finsbury Park
+13:30  Finsbury Park
+17:05  Alexandra Palace
+ 7:15  Alexandra Palace
+ 9:40  Alexandra Palace"
+`;

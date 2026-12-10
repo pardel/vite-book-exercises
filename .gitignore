@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+.vitest/
+
+# The signal box's working files, and the copies npm run verify works on
+.signal/
+.verify/

@@ -1,0 +1,8 @@
+{
+  "name": "northern-heights-network",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ready": "vp check && vp run -r test && vp run -r build"
+  }
+}

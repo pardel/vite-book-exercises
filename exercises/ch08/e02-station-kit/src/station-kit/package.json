@@ -1,0 +1,6 @@
+{
+  "name": "@northern-heights/station-kit",
+  "private": true,
+  "type": "module",
+  "main": "./index.ts"
+}
